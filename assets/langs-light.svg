@@ -16,18 +16,18 @@
   <text x="20" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700"
         letter-spacing="2.6" fill="#8a6a1e">MOST USED LANGUAGES</text>
   <path d="M20 40 H 360" stroke="#8a6a1e" stroke-width="1" stroke-dasharray="1.5 5" opacity="0.55"/>
-  <rect x="24.0" y="58" width="171.0" height="11" rx="2.5" fill="#ad7020"/>
-  <rect x="197.0" y="58" width="49.8" height="11" rx="2.5" fill="#9c5f22"/>
-  <rect x="248.8" y="58" width="33.7" height="11" rx="2.5" fill="#8b4b25"/>
-  <rect x="284.5" y="58" width="22.2" height="11" rx="2.5" fill="#7a3927"/>
-  <rect x="308.7" y="58" width="20.0" height="11" rx="2.5" fill="#682a26"/>
-  <rect x="330.7" y="58" width="5.1" height="11" rx="2.5" fill="#551d1f"/>
-  <rect x="337.8" y="58" width="16.2" height="11" rx="2.5" fill="#8a8170"/>
-  <circle cx="29" cy="88" r="4.6" fill="#ad7020"/><text x="41" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Rust <tspan fill="#2b1e08" font-weight="700">52.1%</tspan></text>
-  <circle cx="201" cy="88" r="4.6" fill="#9c5f22"/><text x="213" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Python <tspan fill="#2b1e08" font-weight="700">15.6%</tspan></text>
-  <circle cx="29" cy="110" r="4.6" fill="#8b4b25"/><text x="41" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Dart <tspan fill="#2b1e08" font-weight="700">10.8%</tspan></text>
-  <circle cx="201" cy="110" r="4.6" fill="#7a3927"/><text x="213" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">TypeScript <tspan fill="#2b1e08" font-weight="700">7.3%</tspan></text>
-  <circle cx="29" cy="132" r="4.6" fill="#682a26"/><text x="41" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">HTML <tspan fill="#2b1e08" font-weight="700">6.6%</tspan></text>
-  <circle cx="201" cy="132" r="4.6" fill="#551d1f"/><text x="213" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">C++ <tspan fill="#2b1e08" font-weight="700">2.1%</tspan></text>
-  <circle cx="29" cy="154" r="4.6" fill="#8a8170"/><text x="41" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Other <tspan fill="#2b1e08" font-weight="700">5.5%</tspan></text>
+  <rect x="24.0" y="58" width="182.6" height="11" rx="2.5" fill="#ad7020"/>
+  <rect x="208.6" y="58" width="73.0" height="11" rx="2.5" fill="#9c5f22"/>
+  <rect x="283.6" y="58" width="20.7" height="11" rx="2.5" fill="#8b4b25"/>
+  <rect x="306.2" y="58" width="18.3" height="11" rx="2.5" fill="#7a3927"/>
+  <rect x="326.5" y="58" width="10.9" height="11" rx="2.5" fill="#682a26"/>
+  <rect x="339.4" y="58" width="2.1" height="11" rx="2.5" fill="#551d1f"/>
+  <rect x="343.5" y="58" width="10.5" height="11" rx="2.5" fill="#8a8170"/>
+  <circle cx="29" cy="88" r="4.6" fill="#ad7020"/><text x="41" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Rust <tspan fill="#2b1e08" font-weight="700">55.6%</tspan></text>
+  <circle cx="201" cy="88" r="4.6" fill="#9c5f22"/><text x="213" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Python <tspan fill="#2b1e08" font-weight="700">22.6%</tspan></text>
+  <circle cx="29" cy="110" r="4.6" fill="#8b4b25"/><text x="41" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">TypeScript <tspan fill="#2b1e08" font-weight="700">6.8%</tspan></text>
+  <circle cx="201" cy="110" r="4.6" fill="#7a3927"/><text x="213" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Dart <tspan fill="#2b1e08" font-weight="700">6.1%</tspan></text>
+  <circle cx="29" cy="132" r="4.6" fill="#682a26"/><text x="41" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">HTML <tspan fill="#2b1e08" font-weight="700">3.9%</tspan></text>
+  <circle cx="201" cy="132" r="4.6" fill="#551d1f"/><text x="213" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">C++ <tspan fill="#2b1e08" font-weight="700">1.2%</tspan></text>
+  <circle cx="29" cy="154" r="4.6" fill="#8a8170"/><text x="41" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5320">Other <tspan fill="#2b1e08" font-weight="700">3.8%</tspan></text>
 </svg>

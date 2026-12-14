@@ -19,18 +19,18 @@
   <path d="M56 214.0 H 866" stroke="#3a2c18" stroke-width="1"/>
   <text x="47" y="218.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8a7350">0</text>
   <path d="M56 144.0 H 866" stroke="#3a2c18" stroke-width="1"/>
-  <text x="47" y="148.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8a7350">87</text>
+  <text x="47" y="148.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8a7350">113</text>
   <path d="M56 74.0 H 866" stroke="#3a2c18" stroke-width="1"/>
-  <text x="47" y="78.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8a7350">174</text>
-  <polygon points="56,214 56.0,175.4 83.9,115.8 111.9,147.2 139.8,111.8 167.7,192.3 195.7,206.0 223.6,210.0 251.5,214.0 279.4,214.0 307.4,90.1 335.3,114.2 363.2,99.7 391.2,211.6 419.1,179.4 447.0,170.6 475.0,185.8 502.9,153.7 530.8,147.2 558.8,177.0 586.7,204.3 614.6,214.0 642.6,214.0 670.5,214.0 698.4,111.8 726.3,214.0 754.3,189.9 782.2,188.3 810.1,208.4 838.1,185.0 866.0,74.0 866,214" fill="#e7c469" opacity="0.13"/>
-  <polyline points="56.0,175.4 83.9,115.8 111.9,147.2 139.8,111.8 167.7,192.3 195.7,206.0 223.6,210.0 251.5,214.0 279.4,214.0 307.4,90.1 335.3,114.2 363.2,99.7 391.2,211.6 419.1,179.4 447.0,170.6 475.0,185.8 502.9,153.7 530.8,147.2 558.8,177.0 586.7,204.3 614.6,214.0 642.6,214.0 670.5,214.0 698.4,111.8 726.3,214.0 754.3,189.9 782.2,188.3 810.1,208.4 838.1,185.0 866.0,74.0" fill="none" stroke="#e7c469" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="866.0" cy="74.0" r="4" fill="#a8412a" stroke="#14100a" stroke-width="2"/>
-  <text x="866.0" y="63.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" text-anchor="end" fill="#f0e4c8">174</text>
-  <text x="56.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">14 Nov</text>
-  <text x="195.7" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">19 Nov</text>
-  <text x="335.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">24 Nov</text>
-  <text x="475.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">29 Nov</text>
-  <text x="614.6" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">4 Dec</text>
-  <text x="754.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">9 Dec</text>
+  <text x="47" y="78.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8a7350">226</text>
+  <polygon points="56,214 56.0,138.4 83.9,162.6 111.9,135.3 139.8,197.3 167.7,207.8 195.7,210.9 223.6,214.0 251.5,214.0 279.4,118.6 307.4,137.2 335.3,126.0 363.2,212.1 391.2,187.4 419.1,180.5 447.0,192.3 475.0,167.5 502.9,162.6 530.8,185.5 558.8,206.6 586.7,214.0 614.6,214.0 642.6,214.0 670.5,135.3 698.4,214.0 726.3,195.4 754.3,194.2 782.2,209.7 810.1,191.7 838.1,74.0 866.0,135.9 866,214" fill="#e7c469" opacity="0.13"/>
+  <polyline points="56.0,138.4 83.9,162.6 111.9,135.3 139.8,197.3 167.7,207.8 195.7,210.9 223.6,214.0 251.5,214.0 279.4,118.6 307.4,137.2 335.3,126.0 363.2,212.1 391.2,187.4 419.1,180.5 447.0,192.3 475.0,167.5 502.9,162.6 530.8,185.5 558.8,206.6 586.7,214.0 614.6,214.0 642.6,214.0 670.5,135.3 698.4,214.0 726.3,195.4 754.3,194.2 782.2,209.7 810.1,191.7 838.1,74.0 866.0,135.9" fill="none" stroke="#e7c469" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="838.1" cy="74.0" r="4" fill="#a8412a" stroke="#14100a" stroke-width="2"/>
+  <text x="838.1" y="63.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" text-anchor="end" fill="#f0e4c8">226</text>
+  <text x="56.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">15 Nov</text>
+  <text x="195.7" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">20 Nov</text>
+  <text x="335.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">25 Nov</text>
+  <text x="475.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">30 Nov</text>
+  <text x="614.6" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">5 Dec</text>
+  <text x="754.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8a7350">10 Dec</text>
   <text x="461" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" text-anchor="middle" fill="#bda06e">Nulla dies sine linea — contributions, last 30 days</text>
 </svg>

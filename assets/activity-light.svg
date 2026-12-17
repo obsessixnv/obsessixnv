@@ -22,15 +22,15 @@
   <text x="47" y="148.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8d7b52">142</text>
   <path d="M56 74.0 H 866" stroke="#d9c9a2" stroke-width="1"/>
   <text x="47" y="78.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="end" fill="#8d7b52">284</text>
-  <polygon points="56,214 56.0,151.4 83.9,200.7 111.9,209.1 139.8,211.5 167.7,214.0 195.7,214.0 223.6,138.1 251.5,152.9 279.4,144.0 307.4,212.5 335.3,192.8 363.2,187.4 391.2,196.7 419.1,177.0 447.0,173.1 475.0,191.3 502.9,208.1 530.8,214.0 558.8,214.0 586.7,214.0 614.6,151.4 642.6,214.0 670.5,163.2 698.4,157.8 726.3,210.5 754.3,196.3 782.2,102.6 810.1,109.0 838.1,74.0 866.0,189.4 866,214" fill="#a87c1c" opacity="0.20"/>
-  <polyline points="56.0,151.4 83.9,200.7 111.9,209.1 139.8,211.5 167.7,214.0 195.7,214.0 223.6,138.1 251.5,152.9 279.4,144.0 307.4,212.5 335.3,192.8 363.2,187.4 391.2,196.7 419.1,177.0 447.0,173.1 475.0,191.3 502.9,208.1 530.8,214.0 558.8,214.0 586.7,214.0 614.6,151.4 642.6,214.0 670.5,163.2 698.4,157.8 726.3,210.5 754.3,196.3 782.2,102.6 810.1,109.0 838.1,74.0 866.0,189.4" fill="none" stroke="#a87c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="838.1" cy="74.0" r="4" fill="#8f3323" stroke="#f3e9d2" stroke-width="2"/>
-  <text x="838.1" y="63.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" text-anchor="end" fill="#2b1e08">284</text>
-  <text x="56.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">17 Nov</text>
-  <text x="195.7" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">22 Nov</text>
-  <text x="335.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">27 Nov</text>
-  <text x="475.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">2 Dec</text>
-  <text x="614.6" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">7 Dec</text>
-  <text x="754.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">12 Dec</text>
+  <polygon points="56,214 56.0,200.7 83.9,209.1 111.9,211.5 139.8,214.0 167.7,214.0 195.7,138.1 223.6,152.9 251.5,144.0 279.4,212.5 307.4,192.8 335.3,187.4 363.2,196.7 391.2,177.0 419.1,173.1 447.0,191.3 475.0,208.1 502.9,214.0 530.8,214.0 558.8,214.0 586.7,151.4 614.6,214.0 642.6,163.2 670.5,157.8 698.4,210.5 726.3,196.3 754.3,102.6 782.2,109.0 810.1,74.0 838.1,184.4 866.0,184.9 866,214" fill="#a87c1c" opacity="0.20"/>
+  <polyline points="56.0,200.7 83.9,209.1 111.9,211.5 139.8,214.0 167.7,214.0 195.7,138.1 223.6,152.9 251.5,144.0 279.4,212.5 307.4,192.8 335.3,187.4 363.2,196.7 391.2,177.0 419.1,173.1 447.0,191.3 475.0,208.1 502.9,214.0 530.8,214.0 558.8,214.0 586.7,151.4 614.6,214.0 642.6,163.2 670.5,157.8 698.4,210.5 726.3,196.3 754.3,102.6 782.2,109.0 810.1,74.0 838.1,184.4 866.0,184.9" fill="none" stroke="#a87c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="810.1" cy="74.0" r="4" fill="#8f3323" stroke="#f3e9d2" stroke-width="2"/>
+  <text x="810.1" y="63.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" text-anchor="end" fill="#2b1e08">284</text>
+  <text x="56.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">18 Nov</text>
+  <text x="195.7" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">23 Nov</text>
+  <text x="335.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">28 Nov</text>
+  <text x="475.0" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">3 Dec</text>
+  <text x="614.6" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">8 Dec</text>
+  <text x="754.3" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" text-anchor="middle" fill="#8d7b52">13 Dec</text>
   <text x="461" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" text-anchor="middle" fill="#6b5320">Nulla dies sine linea — contributions, last 30 days</text>
 </svg>
